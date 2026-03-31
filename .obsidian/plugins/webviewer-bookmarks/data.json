@@ -1,0 +1,12 @@
+{
+  "bookmarks": [
+    {
+      "url": "https://gemini.google.com/app",
+      "title": "gemini",
+      "ribbon": true,
+      "command": false,
+      "openMode": "current",
+      "lucide": "bot"
+    }
+  ]
+}
